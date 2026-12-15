@@ -1,0 +1,7 @@
+git status                                    show changed files
+git add .                                     stage everything
+git commit -m "message"                       record a commit
+git push                                      upload to Github
+git pull                                      download changes                     
+git log --oneline -10                         last ten commits
+git diff                                      show unstaged changes
